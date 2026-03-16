@@ -8,7 +8,7 @@
 #define WIFI_SSID "moto g85"
 #define WIFI_PASSWORD "12345678"
 
-#define FIREBASE_URL "https://crash-detection-v0-default-rtdb.firebaseio.com/sensor_data.json"
+#define FIREBASE_URL "******"
 
 Adafruit_MPU6050 mpu; 
 
